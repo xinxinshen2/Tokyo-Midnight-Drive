@@ -5,7 +5,7 @@ html,body{height:100%;height:100dvh;overscroll-behavior:none;touch-action:none;u
 @media(max-width:700px){.logo{font-size:27px;margin:5px 0}.eyebrow{font-size:9px}.sub{display:none}.top{left:14px;right:14px}.status{font-size:9px}.quick{top:max(63px,calc(env(safe-area-inset-top) + 43px))}.controls{top:max(110px,calc(env(safe-area-inset-top) + 92px));left:10px;right:10px}.controls .btn,.controls select{min-height:34px;font-size:11px}.hud{bottom:135px;left:16px}.hud .number{font-size:46px}.scene{bottom:139px;right:16px;max-width:54%}.scene .name{font-size:16px}.scene .en{font-size:8px}.hint{display:none}.driveGroup{gap:7px}.driveKey{width:64px;height:70px}.driveKey.gas{height:88px}}
 @media(orientation:landscape) and (max-height:500px){.logo{font-size:25px}.sub{display:none}.top{top:max(8px,env(safe-area-inset-top))}.quick{top:max(53px,calc(env(safe-area-inset-top) + 40px))}.controls{top:max(95px,calc(env(safe-area-inset-top) + 80px));max-width:75vw}.hud{bottom:100px}.hud .number{font-size:38px}.scene{bottom:100px}.scene .name{font-size:15px}.driveKey{width:62px;height:60px;border-radius:16px}.driveKey.gas{height:73px}.hint{display:none}}
  .impact{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);pointer-events:none;color:#ffd1b5;letter-spacing:.18em;font:700 13px system-ui;text-shadow:0 2px 12px #000,0 0 15px #e9652b;opacity:0;z-index:4}.hidden .impact{display:none}.impact.show{opacity:1}.gear.hit{color:#ffb59a}
-</style></head><body><canvas id="c"></canvas><div class="veil"></div><div class="top"><div><div class="eyebrow">TOKYO / RIVALS SMOOTH V10</div><div class="logo"><b>東京</b> MIDNIGHT</div><div class="sub">RAIN · ASPHALT · STEEL</div></div><div class="status"><span class="dot"></span>REALTIME 3D<br><br><span id="shot">DRIVE / CHASE</span></div></div><div class="hud"><div class="eyebrow">VELOCITY</div><div class="number"><span id="speed">0</span><small>KM/H</small></div><div class="gear" id="gear">D · MANUAL</div></div><div class="scene"><div class="eyebrow" id="chapter">01 / 03</div><div class="name" id="sceneName">銀座 · 首都高</div><div class="en" id="sceneEn">GINZA / EXPRESSWAY</div></div><div class="quick"><button class="btn" id="driveMode">电影模式</button><button class="btn" id="viewMode">镜头</button><button class="btn" id="menu">☰ 设置</button></div><div class="drive" aria-label="驾驶控制"><div class="driveGroup"><button class="driveKey" data-key="left" aria-label="左转">‹<small>左转</small></button><button class="driveKey" data-key="right" aria-label="右转">›<small>右转</small></button></div><div class="driveGroup"><button class="driveKey brake" data-key="brake" aria-label="刹车">▥<small>刹车</small></button><button class="driveKey gas" data-key="gas" aria-label="油门">▲<small>油门</small></button></div></div><div class="hint">W / ↑ 油门 · S / ↓ 刹车 · A D / ← → 转向</div><div class="controls" id="settings" hidden><input aria-label="播放进度" class="track" id="seek" type="range" min="0" max="1000" value="0"><button class="btn primary" id="play">❚❚ 暂停</button><button class="btn jump active" data-t="0">01 银座</button><button class="btn jump" data-t="1">02 隧道</button><button class="btn jump" data-t="2">03 大桥</button><select id="camera" aria-label="运镜"><option value="auto">电影自动运镜</option><option value="front">低位前追</option><option value="side">侧面跟拍</option><option value="rear">尾部追踪</option><option value="hood">车头视角</option><option value="orbit">环绕展示</option></select><select id="rate" aria-label="播放速度"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select><button class="btn" id="trafficToggle">交通 ON</button><button class="btn" id="rain">雨 ON</button><button class="btn" id="quality">画质 HIGH</button><button class="btn" id="full">全屏</button><button class="btn" id="reset">重置车辆</button><button class="btn" id="clean">隐藏 HUD</button><span class="time" id="clock">00:00 / 00:28</span></div><div class="impact" id="impact" role="status"></div><div class="error" id="error"></div>
+</style></head><body><canvas id="c"></canvas><div class="veil"></div><div class="top"><div><div class="eyebrow">TOKYO / FULL THROTTLE V11</div><div class="logo"><b>東京</b> MIDNIGHT</div><div class="sub">RAIN · ASPHALT · STEEL</div></div><div class="status"><span class="dot"></span>REALTIME 3D<br><br><span id="shot">DRIVE / CHASE</span></div></div><div class="hud"><div class="eyebrow">VELOCITY</div><div class="number"><span id="speed">0</span><small>KM/H</small></div><div class="gear" id="gear">D · MANUAL</div></div><div class="scene"><div class="eyebrow" id="chapter">01 / 03</div><div class="name" id="sceneName">銀座 · 首都高</div><div class="en" id="sceneEn">GINZA / EXPRESSWAY</div></div><div class="quick"><button class="btn" id="driveMode">电影模式</button><button class="btn" id="viewMode">镜头</button><button class="btn" id="menu">☰ 设置</button></div><div class="drive" aria-label="驾驶控制"><div class="driveGroup"><button class="driveKey" data-key="left" aria-label="左转">‹<small>左转</small></button><button class="driveKey" data-key="right" aria-label="右转">›<small>右转</small></button></div><div class="driveGroup"><button class="driveKey brake" data-key="brake" aria-label="刹车">▥<small>刹车</small></button><button class="driveKey gas" data-key="gas" aria-label="油门">▲<small>油门</small></button></div></div><div class="hint">W / ↑ 油门 · S / ↓ 刹车 · A D / ← → 转向</div><div class="controls" id="settings" hidden><input aria-label="播放进度" class="track" id="seek" type="range" min="0" max="1000" value="0"><button class="btn primary" id="play">❚❚ 暂停</button><button class="btn jump active" data-t="0">01 银座</button><button class="btn jump" data-t="1">02 隧道</button><button class="btn jump" data-t="2">03 大桥</button><select id="camera" aria-label="运镜"><option value="auto">电影自动运镜</option><option value="front">低位前追</option><option value="side">侧面跟拍</option><option value="rear">尾部追踪</option><option value="hood">车头视角</option><option value="orbit">环绕展示</option></select><select id="rate" aria-label="播放速度"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select><button class="btn" id="trafficToggle">交通 ON</button><button class="btn" id="rain">雨 ON</button><button class="btn" id="quality">画质 HIGH</button><button class="btn" id="full">全屏</button><button class="btn" id="reset">重置车辆</button><button class="btn" id="clean">隐藏 HUD</button><span class="time" id="clock">00:00 / 00:28</span></div><div class="impact" id="impact" role="status"></div><div class="error" id="error"></div>
 <script>
 window.addEventListener('error',e=>{let el=document.getElementById('error');if(el&&!window.__ready){el.style.display='grid';el.textContent='3D 初始化失败：'+(e.message||'请使用支持 WebGL 2 的浏览器。');}});(()=>{'use strict';const canvas=document.querySelector('#c'),gl=canvas.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'high-performance'});if(!gl){document.querySelector('#error').style.display='grid';document.querySelector('#error').textContent='需要支持 WebGL 2 的浏览器。请用 Safari（iOS 15+）或 Chrome 打开网页，而非文件预览器。';return;}
 const mobile=matchMedia('(pointer:coarse)').matches||/Android|iPhone|iPad/i.test(navigator.userAgent);const TAU=Math.PI*2,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),mix=(a,b,t)=>a+(b-a)*t,smooth=t=>t*t*(3-2*t),vadd=(a,b)=>a.map((x,i)=>x+b[i]),vsub=(a,b)=>a.map((x,i)=>x-b[i]),vmul=(a,s)=>a.map(x=>x*s),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],norm=a=>vmul(a,1/(Math.hypot(...a)||1));let seed=82917;const rand=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296),rr=(a,b)=>mix(a,b,rand());
@@ -82,7 +82,7 @@ const dur=28,dist=LOOP,chapters=[['銀座 · 首都高','GINZA / EXPRESSWAY'],['
 // Ring-coordinate traffic and collision system. All vehicle distances wrap at the same seam as the road.
 const wrapD=d=>((d%LOOP)+LOOP)%LOOP,deltaD=(a,b)=>wrapD(a-b+LOOP/2)-LOOP/2;
 function contact(px,pd,tx,td,tw,tl){let dx=px-tx,d=deltaD(td,pd),ox=1.06+tw-Math.abs(dx),oz=2.29+tl-Math.abs(d);return ox>0&&oz>0?{dx,d,ox,oz}:null;}
-function resetTraffic(at=0){traffic.length=0;for(let lane=0;lane<3;lane++){if(!manual&&lane===1)continue;for(let j=0;j<9;j++){let model=(j*3+lane*2+Math.floor(j/3))%6,base=16+((j*7+lane*11)%18);if(model===5)base=Math.min(base,23);traffic.push({lane,x:(lane-1)*4.8,d:wrapD(at+42+lane*32+j*LOOP/9),model,base,v:base,vx:0,yaw:0,spin:0,roll:0,pitch:0,stun:0,shove:0,shoveX:0,racer:false});}}for(let i=0;i<5;i++){let lane=[0,2,0,2,1][i];if(!manual&&lane===1)lane=0;let d=wrapD(at+[22,49,-38,-105,220][i]);for(let tries=0;tries<40&&traffic.some(b=>Math.abs(b.x-(lane-1)*4.8)<2.5&&Math.abs(deltaD(b.d,d))<18);tries++)d=wrapD(d+21);traffic.push({lane,x:(lane-1)*4.8,d,model:6+i,base:111.111,v:[12,17,30,46,54][i],vx:0,yaw:0,spin:0,roll:0,pitch:0,stun:0,shove:0,shoveX:0,racer:true,decision:i*.06,hold:0,wheel:0,scan:0,limit:111.111});}sparks.length=0;wallContact=false;hitCooldown=0;impact=0;impactRoll=0;}
+function resetTraffic(at=0){traffic.length=0;for(let lane=0;lane<3;lane++){if(!manual&&lane===1)continue;for(let j=0;j<9;j++){let model=(j*3+lane*2+Math.floor(j/3))%6,base=16+((j*7+lane*11)%18);if(model===5)base=Math.min(base,23);traffic.push({lane,x:(lane-1)*4.8,d:wrapD(at+42+lane*32+j*LOOP/9),model,base,v:base,vx:0,yaw:0,spin:0,roll:0,pitch:0,stun:0,shove:0,shoveX:0,racer:false});}}for(let i=0;i<5;i++){let lane=[0,2,0,2,1][i];if(!manual&&lane===1)lane=0;let d=wrapD(at+[22,49,-38,-105,220][i]);for(let tries=0;tries<40&&traffic.some(b=>Math.abs(b.x-(lane-1)*4.8)<2.5&&Math.abs(deltaD(b.d,d))<18);tries++)d=wrapD(d+21);traffic.push({lane,x:(lane-1)*4.8,d,model:6+i,base:111.111,v:[12,17,30,46,54][i],vx:0,yaw:0,spin:0,roll:0,pitch:0,stun:0,shove:0,shoveX:0,racer:true,decision:i*.06,hold:0,wheel:0,scan:0,limit:111.111,behind:0,respawnWait:0,boost:false});}sparks.length=0;wallContact=false;hitCooldown=0;impact=0;impactRoll=0;}
 function crash(force,x,d,side,label){if(hitCooldown>0)return;hitCooldown=.42;impact=clamp(.28+force/48,.28,1);impactRoll=side*impact;hitCount++;impactText=label;let n=mobile?18:34;for(let i=0;i<n;i++){let a=Math.random(),life=.19+Math.random()*.39;sparks.push({x,y:.25+Math.random()*.35,d:wrapD(d),vx:side*(1+Math.random()*6),vy:1+Math.random()*5,v:Math.max(0,speed*.50-4+Math.random()*16),life,max:life});}if(sparks.length>120)sparks.splice(0,sparks.length-120);}
 // Finite-mass traffic dynamics and gradual recovery from impacts.
 const laneX=i=>(i-1)*4.8, nearestLane=x=>clamp(Math.round(x/4.8)+1,0,2);
@@ -95,30 +95,60 @@ function raceLaneInfo(a,lane){let front=LOOP,rear=LOOP,frontV=111.111,rearV=0;
  see(manual?lateral:0,distance,manual?speed:dist/dur*rate);
  return {front,rear,frontV,rearV};
 }
-function raceDrive(a,dt,stunned){
- if(stunned){a.v=Math.max(0,a.v-dt*1.2);a.hold=.5;a.scan=0;return;}
- a.decision-=dt;a.hold=Math.max(0,a.hold-dt);
- if(a.decision<=0){a.decision=.16+(a.model%3)*.025;
-  let current=raceLaneInfo(a,a.lane),near=current.front<Math.max(22,(a.v-current.frontV)*2.3+15),best=a.lane;
-  if(a.hold<=0&&near&&Math.abs(a.x-laneX(a.lane))<.8){
-   let score=current.front-Math.max(0,a.v-current.frontV)*.8;
-   for(let lane of [a.lane-1,a.lane+1]){if(lane<0||lane>2||(!manual&&lane===1))continue;let q=raceLaneInfo(a,lane);
-    if(q.rear<Math.max(13,(q.rearV-a.v)*1.25+9)||q.front<Math.max(15,(a.v-q.frontV)*.85+12))continue;
-    let candidate=q.front-Math.max(0,a.v-q.frontV)*.8-8;if(candidate>score){score=candidate;best=lane;}
-   }
-   if(best!==a.lane){a.lane=best;a.hold=.85;}
+// Full throttle, predictive trajectory selection and offscreen rear recycling.
+function rivalObstacles(a){
+ let list=[];
+ for(let b of traffic){if(b===a)continue;let d=deltaD(b.d,a.d);if(d< -65||d>260)continue;list.push({d,x:b.x,v:b.v,vx:b.vx,w:trafficModels[b.model].halfW,l:trafficModels[b.model].halfL});}
+ let d=deltaD(distance,a.d);if(d>=-65&&d<=260)list.push({d,x:manual?lateral:0,v:manual?speed:dist/dur*rate,vx:manual?lateralV:0,w:1.10,l:2.29});
+ return list;
+}
+function rivalPathCost(a,lane,obs){
+ let target=laneX(lane),x=a.x,vx=a.vx,cost=Math.abs(target-a.x)*.15+(lane!==a.lane?.8:0),cap=a.boost?119.444:a.base,travel=0,sv=a.v;
+ // Integrate with small steps; assess both the swept lane change and the road ahead.
+ for(let k=1;k<=40;k++){let t=k*.05,step=.05;
+  let want=clamp((target-x)*8,-14,14);vx=mix(vx,want,1-Math.exp(-step*12));x+=vx*step;
+  sv=Math.min(cap,sv+step*17.5*(1-sv/157));travel+=sv*step;
+  if(k%2)continue;
+  for(let b of obs){let gap=b.d+b.v*t-travel,otherX=clamp(b.x+b.vx*Math.min(t,.45),-6.2,6.2),longitudinal=Math.abs(gap)-(2.30+b.l),side=Math.abs(otherX-x)-(1.10+b.w);
+   if(longitudinal<2&&side<.35)cost+=(200+Math.max(0,-side)*80)/(1+t*.5);
+   else if(longitudinal<18&&side<.75)cost+=Math.max(0,18-longitudinal)*(.75-side)*.25/(1+t);
   }
  }
- a.scan=(a.scan||0)-dt;if(a.scan<=0){a.scan=.075;let target=raceLaneInfo(a,a.lane),actual=nearestLane(a.x)===a.lane?target:raceLaneInfo(a,nearestLane(a.x));let speedLimit=a.base;for(let q of [target,actual]){if(q.front<Math.max(35,(a.v-q.frontV)*2+18)){let safe=Math.sqrt(Math.max(0,q.frontV*q.frontV+2*16*Math.max(0,q.front-10)));speedLimit=Math.min(speedLimit,safe);}}a.limit=speedLimit;}
- let acceleration=a.v>(a.limit??a.base)+.25?-16:17.5*(1-a.v/157);
- a.v=clamp(a.v+acceleration*dt,0,a.base);
+ return cost;
+}
+function raceDrive(a,dt,stunned){
+ if(stunned){a.v=Math.max(0,a.v-dt*1.2);a.decision=0;a.hold=0;return;}
+ let gap=deltaD(a.d,distance);if(a.boost&&gap>=-12)a.boost=false;
+ let cap=a.boost?119.444:a.base;
+ a.v=Math.min(a.v+dt*17.5*(1-a.v/157),Math.max(cap,a.v-dt*4));
+ a.decision-=dt;a.hold=Math.max(0,(a.hold||0)-dt);
+ if(a.decision<=0){a.decision=.085+(a.model%3)*.01;let obs=rivalObstacles(a),best=a.lane,bestCost=rivalPathCost(a,best,obs);
+  // Commit through the lane-change unless the intended trajectory becomes unsafe.
+  if(a.hold>0&&bestCost<100)return;
+  for(let lane=0;lane<3;lane++){if(lane===a.lane||(!manual&&lane===1))continue;let c=rivalPathCost(a,lane,obs);if(c<bestCost-1){bestCost=c;best=lane;}}
+  if(best!==a.lane){a.lane=best;a.hold=.55;}
+ }
+}
+function recycleRivals(dt){
+ if(!manual)return;
+ for(let a of traffic){if(!a.racer)continue;a.respawnWait=Math.max(0,(a.respawnWait||0)-dt);let gap=deltaD(a.d,distance);
+  a.behind=gap< -260?(a.behind||0)+dt:0;if(a.behind<.65||a.respawnWait>0)continue;
+  let rearView=mode==='rear'||mode==='hood',min=rearView?85:235,max=rearView?155:255;
+  let done=false;
+  for(let n=0;n<24;n++){let lane=Math.floor(Math.random()*3),x=laneX(lane),back=min+Math.random()*(max-min),d=wrapD(distance-back);
+   if(traffic.some(b=>b!==a&&Math.abs(b.x-x)<2.65&&Math.abs(deltaD(b.d,d))<27))continue;
+   let v=clamp(Math.max(speed+8+Math.random()*10,55+Math.random()*20),0,119.444);
+   Object.assign(a,{lane,x,d,v,vx:0,yaw:0,spin:0,roll:0,pitch:0,stun:0,shove:0,shoveX:x,decision:0,hold:0,scan:0,behind:0,respawnWait:2.2,boost:true});done=true;break;
+  }
+  if(!done)a.respawnWait=.35;
+ }
 }
 function moveTraffic(dt){if(!trafficOn)return;
  for(let a of traffic){
    let desired=a.base;if(!a.racer){a.followScan=(a.followScan||0)-dt;if(a.followScan<=0){a.followScan=.075+(a.model%3)*.01;let gap=32,lead=null;for(let b of traffic){if(a===b||Math.abs(a.x-b.x)>2.35)continue;let g=wrapD(b.d-a.d);if(g<gap){gap=g;lead=b;}}a.followLimit=lead?Math.min(a.base,Math.max(0,lead.v+(gap-13)*.65)):a.base;}desired=a.followLimit??a.base;}
    let stunned=a.stun>0;a.stun=Math.max(0,a.stun-dt);a.shove=Math.max(0,a.shove-dt);
    if(a.racer){raceDrive(a,dt,stunned);a.wheel=(a.wheel+a.v*dt/.425)%TAU;}else a.v=mix(a.v,desired,1-Math.exp(-dt*(stunned?.30:1.25)));
-   if(a.shove>0){let remaining=a.shoveX-a.x;let desiredX=clamp(remaining*4,-10,10);a.vx=mix(a.vx,desiredX,1-Math.exp(-dt*12));}else if(!stunned){if(!a.racer)a.lane=nearestLane(a.x);let target=clamp((laneX(a.lane)-a.x)*(a.racer?4.5:1.35),a.racer?-13:-2.6,a.racer?13:2.6);a.vx=mix(a.vx,target,1-Math.exp(-dt*(a.racer?8:2.1)));}else a.vx*=Math.exp(-dt*.85);
+   if(a.shove>0){let remaining=a.shoveX-a.x;let desiredX=clamp(remaining*4,-10,10);a.vx=mix(a.vx,desiredX,1-Math.exp(-dt*12));}else if(!stunned){if(!a.racer)a.lane=nearestLane(a.x);let target=clamp((laneX(a.lane)-a.x)*(a.racer?8:1.35),a.racer?-14:-2.6,a.racer?14:2.6);a.vx=mix(a.vx,target,1-Math.exp(-dt*(a.racer?12:2.1)));}else a.vx*=Math.exp(-dt*.85);
    a.x+=a.vx*dt;a.d=wrapD(a.d+a.v*dt);
    a.spin*=Math.exp(-dt*(a.shove>0?.9:stunned?2.1:4.8));a.yaw=clamp(a.yaw+a.spin*dt,-.85,.85);
    if(!stunned)a.yaw=mix(a.yaw,clamp(-Math.atan2(a.vx,Math.max(a.v,4))*(a.racer?1.6:1),-.62,.62),1-Math.exp(-dt*(a.racer?9:3)));
@@ -134,6 +164,7 @@ function moveTraffic(dt){if(!trafficOn)return;
    if(rel>.12){let J=1.08*rel/total;a.vx-=J*ia*nx;b.vx+=J*ib*nx;a.v=clamp(a.v-J*ia*nd,0,111.111);b.v=clamp(b.v+J*ib*nd,0,111.111);a.spin-=nx*J*.13*ia;b.spin+=nx*J*.13*ib;a.roll-=nx*.09;b.roll+=nx*.09;a.stun=Math.max(a.stun,.65);b.stun=Math.max(b.stun,.65);}
    trafficWall(a);trafficWall(b);
  }
+ recycleRivals(dt);
 }
 // Arcade ramming: deliberately bias impulses in favor of the player.
 // A rammed car is knocked toward an adjacent lane and remains out of AI lane control.
